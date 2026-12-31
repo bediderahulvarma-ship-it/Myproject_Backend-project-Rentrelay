@@ -1,0 +1,10 @@
+/**
+ * Wrap async route handlers / controllers so rejections pass to Express errorHandler.
+ */
+function asyncHandler(fn) {
+  return function wrappedHandler(req, res, next) {
+    Promise.resolve(fn(req, res, next)).catch(next);
+  };
+}
+
+module.exports = asyncHandler;

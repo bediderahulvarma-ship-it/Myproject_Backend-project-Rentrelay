@@ -1,0 +1,41 @@
+{
+  "name": "rentrelay-backend",
+  "version": "1.0.0",
+  "description": "RentRelay Local Equipment Rental Coordination System - Backend API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed:admin": "node scripts/seedAdmin.js",
+    "seed:equipment": "node scripts/seedEquipment.js",
+    "seed:demo": "node scripts/seedDemo.js",
+    "sqlite:demo": "node sqlite-practice/index.js",
+    "verify:models": "node scripts/verifyModels.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "rentrelay",
+    "express",
+    "mongodb",
+    "mongoose",
+    "jwt"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "multer": "^1.4.5-lts.1",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.4",
+    "supertest": "^7.0.0"
+  }
+}
